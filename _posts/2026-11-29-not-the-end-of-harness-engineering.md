@@ -6,7 +6,7 @@ tags: [AI Agents, Developer Harness, Code Review, Engineering Culture]
 description: "A response to \"The Last Harness You'll Ever Build\": let the agents build, evaluate how they are building, and revise that evaluation through the continuous-improvement mechanisms a good engineering team already uses."
 author: martin
 image: assets/images/not-the-end-of-harness-engineering.jpg
-featured: false
+featured: true
 hidden: false
 comments: true
 ---

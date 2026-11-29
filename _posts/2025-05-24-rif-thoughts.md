@@ -7,7 +7,7 @@ tags: [opinion, thoughts, leadership, management, AI, culture]
 description: "Why this wave of layoffs is different: How AI is reshaping skill demands, exposing the failures of empire building culture, and forcing companies to finally measure what matters."
 author: martin
 image: assets/images/rif-ai-transformation.jpg
-featured: true
+featured: false
 hidden: false
 comments: true
 ---
