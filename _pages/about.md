@@ -8,7 +8,7 @@ comments: true
 <!-- About Header -->
 <div class="about-header">
     <h1 class="about-title">Martin Qian</h1>
-    <p class="about-subtitle">VP of Engineering at Dedrone | Tech Leader | Driving Innovation in Drone Defense Technology</p>
+    <p class="about-subtitle">VP of Engineering at Axon (Dedrone, now part of Axon) | Engineering leader | Builder</p>
 </div>
 
 <!-- About Content Grid -->
