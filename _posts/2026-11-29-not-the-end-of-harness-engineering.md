@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Not the End of Harness Engineering"
+subtitle: "A response to “The Last Harness You’ll Ever Build”: let the agents build, and keep revising how you evaluate them."
 categories: [engineering, engineering-leadership]
 tags: [AI Agents, Developer Harness, Code Review, Engineering Culture]
 description: "A response to \"The Last Harness You'll Ever Build\": let the agents build, evaluate how they are building, and revise that evaluation through the continuous-improvement mechanisms a good engineering team already uses."

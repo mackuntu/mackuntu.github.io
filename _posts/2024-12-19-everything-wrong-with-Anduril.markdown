@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Everything Wrong with Anduril - How Silicon Valley is Failing Defense Customers
+subtitle: "Why Palmer Luckey’s “defense products company” model repeats Silicon Valley’s worst patterns and fails its customers."
 date: 2024-12-19 00:00:00 Z
 categories: [technology, business, defense]
 tags: [green]
