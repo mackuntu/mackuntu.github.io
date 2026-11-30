@@ -16,40 +16,21 @@ document.addEventListener('DOMContentLoaded', function() {
     }
     
     // Mobile menu toggle
-    const menuToggle = document.querySelector('.menu-toggle');
-    const navSections = document.querySelector('.nav-sections');
-    const mainNav = document.querySelector('.main-nav');
-    
-    if (menuToggle) {
-        menuToggle.addEventListener('click', function() {
-            this.classList.toggle('active');
-            
-            // Toggle hamburger animation
-            const lines = this.querySelectorAll('.hamburger-line');
-            lines.forEach((line, index) => {
-                if (this.classList.contains('active')) {
-                    if (index === 0) line.style.transform = 'rotate(45deg) translate(5px, 5px)';
-                    if (index === 1) line.style.opacity = '0';
-                    if (index === 2) line.style.transform = 'rotate(-45deg) translate(7px, -6px)';
-                } else {
-                    line.style.transform = '';
-                    line.style.opacity = '';
-                }
+    const menuToggle = document.querySelector('.mobile-menu-toggle');
+    const compactLinks = document.querySelector('.compact-links');
+    if (menuToggle && compactLinks) {
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.addEventListener('click', function () {
+            const open = compactLinks.classList.toggle('is-open');
+            menuToggle.classList.toggle('active', open);
+            menuToggle.setAttribute('aria-expanded', String(open));
+        });
+        compactLinks.querySelectorAll('a').forEach(function (link) {
+            link.addEventListener('click', function () {
+                compactLinks.classList.remove('is-open');
+                menuToggle.classList.remove('active');
+                menuToggle.setAttribute('aria-expanded', 'false');
             });
-            
-            // Toggle navigation visibility
-            if (navSections) {
-                navSections.style.display = navSections.style.display === 'flex' ? 'none' : 'flex';
-                navSections.style.flexDirection = 'column';
-                navSections.style.position = 'absolute';
-                navSections.style.top = '100%';
-                navSections.style.left = '0';
-                navSections.style.right = '0';
-                navSections.style.backgroundColor = '#ffffff';
-                navSections.style.border = '1px solid #e2e2e2';
-                navSections.style.padding = '20px';
-                navSections.style.zIndex = '1000';
-            }
         });
     }
     

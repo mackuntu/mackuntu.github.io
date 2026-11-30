@@ -64,7 +64,7 @@ a:hover {
 /* Skip Link */
 .skip-link {
     position: absolute;
-    top: -40px;
+    top: -100px;
     left: 6px;
     background: #000;
     color: #fff;
@@ -523,7 +523,7 @@ a:hover {
 
 .stories-grid {
     display: grid;
-    grid-template-columns: 2fr 1fr;
+    grid-template-columns: 1fr 1fr;
     gap: 30px;
 }
 
@@ -704,7 +704,7 @@ a:hover {
     background: linear-gradient(135deg, #326891, #4a90c2);
     color: white;
     padding: 6px 12px;
-    border-radius: 20px;
+    border-radius: 4px;
     font-size: 0.75rem;
     font-weight: 600;
     text-transform: uppercase;
@@ -844,6 +844,14 @@ a:hover {
         max-width: 100% !important;
         max-height: 200px !important;
     }
+
+    .homepage-grid .article-image img,
+    .latest-articles .article-image img,
+    .articles-list .article-image img,
+    .article-item .article-image img {
+        max-width: 100% !important;
+        max-height: 100% !important;
+    }
     
     .article-item h4 {
         font-size: 1.25rem;
@@ -893,6 +901,13 @@ a:hover {
 .sidebar-list a:hover {
     color: #326891;
     text-decoration: none;
+}
+
+.sidebar-list .story-category {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #666;
 }
 
 /* Newsletter Section */
@@ -1033,8 +1048,13 @@ a:hover {
     
     /* Hero Section Mobile */
     .hero-section {
-        height: 400px;
+        height: auto;
         margin-bottom: 40px;
+    }
+
+    .hero-story {
+        height: auto;
+        min-height: 400px;
     }
     
     .hero-content {
@@ -1047,6 +1067,10 @@ a:hover {
     
     .hero-excerpt {
         font-size: 1.125rem;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
     }
     
     .hero-meta {
@@ -1264,6 +1288,10 @@ button:focus {
     color: #ccc;
 }
 
+.story-meta span.story-category::after {
+    content: none;
+}
+
 /* Enhanced Sidebar */
 .sidebar-section:last-child {
     margin-bottom: 0;
@@ -1309,6 +1337,12 @@ button:focus {
     to {
         opacity: 1;
         transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .article-container {
+        animation: none;
     }
 }
 
@@ -1543,6 +1577,8 @@ button:focus {
 
 .article-body p {
     margin-bottom: 1.5em;
+    font-size: inherit;
+    line-height: inherit;
 }
 
 .article-body blockquote {
@@ -1992,7 +2028,13 @@ button:focus {
 }
 
 .layout-post .hero-category {
-    margin-bottom: 20px;
+    background: none;
+    padding: 0;
+    border-radius: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
 }
 
 .layout-post .category-badge {
@@ -2004,7 +2046,7 @@ button:focus {
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.5px;
-    margin-right: 10px;
+    margin-right: 0;
     display: inline-block;
 }
 
@@ -2069,6 +2111,7 @@ button:focus {
 .layout-post .article-container {
     margin-top: 0;
     padding-top: 8px;
+    max-width: 740px;
 }
 
 /* Responsive adjustments - ONLY for individual post pages */
@@ -2170,6 +2213,7 @@ button:focus {
 }
 
 .compact-search-btn {
+    display: none;
     background: none;
     border: none;
     cursor: pointer;
@@ -2217,9 +2261,38 @@ button:focus {
     .compact-links {
         display: none;
     }
+
+    .compact-links.is-open {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        z-index: 20;
+        background: #fff;
+        border-bottom: 1px solid #e2e2e2;
+        padding: 4px 20px 8px;
+        box-shadow: 0 8px 16px rgba(0,0,0,.06);
+    }
+    .compact-links.is-open .compact-link {
+        padding: 12px 0;
+        border-bottom: 1px solid #f0f0f0;
+    }
+    .mobile-menu-toggle.active .hamburger-line:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+    .mobile-menu-toggle.active .hamburger-line:nth-child(2) { opacity: 0; }
+    .mobile-menu-toggle.active .hamburger-line:nth-child(3) { transform: rotate(-45deg) translate(7px, -6px); }
     
     .mobile-menu-toggle {
         display: flex;
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        margin: -8px -10px -8px 0;
+        align-items: center;
+        justify-content: center;
     }
     
     .compact-search-btn {
@@ -2305,6 +2378,7 @@ button:focus {
     margin-bottom: 80px;
     padding-bottom: 60px;
     border-bottom: 1px solid #e2e2e2;
+    scroll-margin-top: 72px;
 }
 
 .category-section:last-child {

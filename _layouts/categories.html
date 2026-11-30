@@ -67,7 +67,7 @@ layout: default
             
             {% if category[1].size > 6 %}
             <div class="category-view-all">
-                <a href="{{ site.baseurl }}/category/{{ category[0] | replace: " ","-" }}" class="view-all-link">
+                <a href="{{ site.baseurl }}/categories#{{ category[0] | replace: " ","-" }}" class="view-all-link">
                     View all {{ category[1].size }} articles in {{ category[0] | capitalize }} →
                 </a>
             </div>
