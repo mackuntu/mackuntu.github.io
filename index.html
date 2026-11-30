@@ -154,7 +154,7 @@ layout: default
             <ul class="sidebar-list">
                 {% for category in site.categories %}
                 <li>
-                    <a href="{{ site.baseurl }}/category/{{ category[0] }}">
+                    <a href="{{ site.baseurl }}/categories#{{ category[0] | replace: " ","-" }}">
                         {{ category[0] | capitalize }} ({{ category[1].size }})
                     </a>
                 </li>

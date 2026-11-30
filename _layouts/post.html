@@ -66,11 +66,6 @@ post_class: post-template
                         <path d="M13.5 1a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM11 2.5a2.5 2.5 0 1 1 .603 1.628l-6.718 3.12a2.499 2.499 0 0 1 0 1.504l6.718 3.12a2.5 2.5 0 1 1-.488.876l-6.718-3.12a2.5 2.5 0 1 1 0-3.256l6.718-3.12A2.5 2.5 0 0 1 11 2.5zm-8.5 4a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm11 5.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/>
                     </svg>
                 </button>
-                <button class="action-btn bookmark-btn" onclick="bookmarkArticle()" aria-label="Bookmark article">
-                    <svg width="16" height="16" viewBox="0 0 16 16">
-                        <path d="M2 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v13.5a.5.5 0 0 1-.777.416L8 13.101l-5.223 2.815A.5.5 0 0 1 2 15.5V2zm2-1a1 1 0 0 0-1 1v12.566l4.723-2.482a.5.5 0 0 1 .554 0L13 14.566V2a1 1 0 0 0-1-1H4z"/>
-                    </svg>
-                </button>
             </div>
         </div>
 
@@ -82,7 +77,7 @@ post_class: post-template
                 <div class="article-category">
                     {% assign sortedCategories = page.categories | sort %}
                     {% for category in sortedCategories %}
-                        <a href="{{site.baseurl}}/category/{{ category | replace: " ","-" }}">{{ category | upcase }}</a>{% unless forloop.last %}, {% endunless %}
+                        <a href="{{site.baseurl}}/categories#{{ category | replace: " ","-" }}">{{ category | upcase }}</a>{% unless forloop.last %}, {% endunless %}
                     {% endfor %}
                 </div>
             {% endif %}
@@ -226,22 +221,6 @@ function shareArticle() {
         navigator.clipboard.writeText(window.location.href).then(() => {
             alert('Article URL copied to clipboard!');
         });
-    }
-}
-
-function bookmarkArticle() {
-    // Simple bookmark functionality - could be enhanced with local storage
-    const bookmarked = localStorage.getItem('bookmarked-{{ page.url | slugify }}');
-    if (bookmarked) {
-        localStorage.removeItem('bookmarked-{{ page.url | slugify }}');
-        alert('Bookmark removed');
-    } else {
-        localStorage.setItem('bookmarked-{{ page.url | slugify }}', JSON.stringify({
-            title: '{{ page.title | escape }}',
-            url: window.location.href,
-            date: new Date().toISOString()
-        }));
-        alert('Article bookmarked!');
     }
 }
 </script>
