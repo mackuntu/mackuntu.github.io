@@ -1938,7 +1938,7 @@ button:focus {
     position: relative;
     width: 100vw;
     margin-left: calc(-50vw + 50%);
-    margin-bottom: 60px;
+    margin-bottom: 24px;
     background-color: #000;
     overflow: hidden;
     display: grid;
@@ -2055,14 +2055,20 @@ button:focus {
 
 /* Article Actions Bar - ONLY for individual post pages */
 .layout-post .article-actions-bar {
-    padding: 20px 0;
+    padding: 8px 0 16px;
     border-bottom: 1px solid #e2e2e2;
-    margin-bottom: 40px;
+    margin-bottom: 28px;
 }
 
 .layout-post .actions-container {
     display: flex;
     gap: 15px;
+}
+
+/* Article Container adjustments - ONLY for individual post pages */
+.layout-post .article-container {
+    margin-top: 0;
+    padding-top: 8px;
 }
 
 /* Responsive adjustments - ONLY for individual post pages */
@@ -2081,23 +2087,27 @@ button:focus {
 
     .layout-post .hero-article-image {
         min-height: 50vh;
+        margin-bottom: 16px;
     }
     
     .layout-post .article-image-container {
         min-height: 0;
         max-height: none;
     }
+
+    .layout-post .article-container {
+        padding-top: 12px;
+    }
+
+    .layout-post .article-actions-bar {
+        padding: 0 0 16px;
+        margin-bottom: 28px;
+    }
 }
 
 /* Remove old article image styles that conflict - ONLY for individual post pages */
 .layout-post .article-image {
     display: none !important;
-}
-
-/* Article Container adjustments - ONLY for individual post pages */
-.layout-post .article-container {
-    margin-top: 0;
-    padding-top: 40px;
 }
 
 /* Minimal Header Styles */
