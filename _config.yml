@@ -1,6 +1,9 @@
 ---
 title: MartinNotes
 timezone: UTC
+url: https://www.mackuntu.com
+baseurl: ""
+lang: en-US
 collections:
   posts:
     title: Posts
@@ -10,9 +13,20 @@ collections:
     output: true
 name: MartinNotes
 description: a blog of Martin Qian.
-logo: assets/images/logo.png
+logo: /assets/images/logo.png
 favicon: favicon.ico
-baseurl: 
+author:
+  name: Martin
+  url: https://www.mackuntu.com
+  uri: https://www.mackuntu.com
+  twitter: martin_qian
+twitter:
+  username: martin_qian
+social:
+  links:
+    - https://twitter.com/martin_qian
+    - https://github.com/mackuntu
+    - https://www.mackuntu.com
 google_analytics: G-MK0NRFNRDN
 disqus: mackuntu
 include:
@@ -35,13 +49,6 @@ plugins:
 - jekyll-sitemap
 - jekyll-feed
 - jekyll-seo-tag
-- jekyll-archives
-jekyll-archives:
-  enabled:
-  - categories
-  layout: archive
-  permalinks:
-    category: "/category/:name/"
 paginate: 6
 paginate_path: "/page:num/"
 markdown: kramdown

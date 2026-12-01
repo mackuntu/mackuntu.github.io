@@ -6,9 +6,17 @@
 
 <link rel="icon" href="{{ site.baseurl }}/favicon.ico">
 
-<title>{{ page.title }} | {{site.name}}</title>
-
 {% seo %}
+{% feed_meta %}
+{% if page.image %}
+<meta property="og:image:alt" content="{{ page.title | escape }}">
+<meta name="twitter:image:alt" content="{{ page.title | escape }}">
+{% elsif site.logo %}
+<meta property="og:image" content="{{ site.logo | absolute_url }}">
+<meta property="og:image:alt" content="{{ site.title | escape }}">
+<meta name="twitter:image" content="{{ site.logo | absolute_url }}">
+<meta name="twitter:image:alt" content="{{ site.title | escape }}">
+{% endif %}
 
 <!-- NYT-style fonts -->
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&family=Noto+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
