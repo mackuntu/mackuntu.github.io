@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Automation Should Lose Ties"
+date: 2026-11-16
 categories: [engineering, engineering-leadership]
 tags: [Automation, Product Engineering, Systems Design]
 description: "Three small bugs from one month on a side project, and the rule they share: when software and a person disagree, the person who looked last wins."
