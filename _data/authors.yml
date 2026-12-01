@@ -1,0 +1,7 @@
+# Resolved by jekyll-seo-tag and jekyll-feed when a post sets `author: martin`.
+# The theme still reads display names from `site.authors` in _config.yml.
+martin:
+  name: Martin
+  twitter: martin_qian
+  url: https://www.mackuntu.com
+  uri: https://www.mackuntu.com
