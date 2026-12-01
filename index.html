@@ -94,7 +94,7 @@ layout: default
             <div class="articles-list">
                 {% assign latest_posts = site.posts %}
                 {% for post in latest_posts limit: 6 %}
-                    {% unless post.hidden == true or post == hero_post %}
+                    {% unless post.hidden == true %}
                     <article class="article-item">
                         {% if post.image %}
                         <div class="article-image">
