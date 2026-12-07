@@ -16,7 +16,7 @@ My son Root was diagnosed with Pitt-Hopkins syndrome this week.
 
 Pitt-Hopkins is a rare genetic condition. One copy of a gene called TCF4 doesn't work fully, and that gene helps guide how the brain develops. It's almost always new in the child, not passed down. Every kid with it is different. Many have delays in movement and speech, and families often describe a happy, social child. There's no approved medicine yet that fixes the underlying cause. Care today is therapy and support, and it helps more than people used to think.
 
-We're still taking this in. Root is our son first and a diagnosis second, and we'll learn what he needs as he shows us.
+We're still learning what this means for him.
 
 Researchers are working on it. A first gene therapy trial started dosing patients this year, and a few other approaches are in early studies. All of it is early, and none of it is a treatment yet.
 
