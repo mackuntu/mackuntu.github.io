@@ -24,6 +24,4 @@ I named this company Dichotomy before any of this. The name came from something 
 
 So I'm going back to school. I just enrolled in two Harvard Medical School online programs that start in January: [Gene Therapy: An Overview of Advances and Applications of Gene Therapies](https://learn.hms.harvard.edu/programs/gene-therapy-overview-advances-and-applications-gene-therapies) and [Nucleic Acid Therapeutics: Existing and Emerging Approaches for Managing and Treating Diseases](https://learn.hms.harvard.edu/programs/nucleic-acid-therapeutics-existing-and-emerging-approaches-managing-and-treating-diseases). I'll be pouring my time and resources into saving Root.
 
-It's also why I built OmniCoach the way I did. I think the best app is one you don't have to open. You open OmniCoach once and pick a race you've signed up for, and it plans your workouts. After that, it just works, and you get your time back for the people who matter.
-
 If you want to learn more about Pitt-Hopkins, the [Pitt Hopkins Research Foundation](https://pitthopkins.org/about-pitt-hopkins/) is where our family is starting.
